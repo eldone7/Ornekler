@@ -1,0 +1,7 @@
+sayilar = []
+
+for i in range(5):
+    sayi =int(input("Sayı giriniz: "))
+    sayilar.append(sayi)
+print(sayilar)
+print(sayilar[::-1])
