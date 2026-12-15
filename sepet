@@ -1,0 +1,6 @@
+sepet = []
+
+for i in range(3):
+    urun = input("Ürününüzün ismini giriniz: ")
+    sepet.append(urun)
+print(sorted(sepet))
