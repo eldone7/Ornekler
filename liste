@@ -1,0 +1,9 @@
+liste = []
+
+for i in range(5):
+    fatura = float(input("Fatura Bedelini Giriniz: "))
+    liste.append(fatura)
+print(liste)
+print(sorted(liste))
+print(round(sum(liste),2))
+print(max(liste))
