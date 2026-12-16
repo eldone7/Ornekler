@@ -1,0 +1,12 @@
+puan = []
+
+for i in range(5):
+    sinav_notu = int(input("Puan Giriniz: "))
+    puan.append(sinav_notu)
+en_dusuk = min(puan)
+en_yuksek = max(puan)
+ortalama = sum(puan)/len(puan)
+print("En düşük puan",en_dusuk)
+print("En yüksek puan",en_yuksek)
+print("Küçükten büyüğe puanlar",sorted(puan))
+print("Sınıf ortalaması",ortalama)
