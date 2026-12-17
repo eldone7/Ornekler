@@ -1,0 +1,5 @@
+cift = []
+for i in range(11):
+    if i%2 == 0:
+        cift.append(i)
+print(cift)
