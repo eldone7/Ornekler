@@ -1,0 +1,8 @@
+harcama = []
+for i in range(3):
+    gun = float(input("Sırayla Günlerin Tutarlarını Giriniz. "))
+    harcama.append(gun)
+if sum(harcama) >= 500:
+    print("Toplam Harcama Tutarı 500'ü Geçmiştir. ",round(sum(harcama),2),"TL Tutmuştur.")
+else:
+    print("Harcamanız ",round(sum(harcama),2),"TL'dir")
