@@ -1,0 +1,10 @@
+gecenler = []
+for i in range(4):
+    notunuz = int(input("Notunuzu Giriniz: "))
+    if notunuz >= 50:
+        gecenler.append(notunuz)
+print("Geçen Notlar",sorted(gecenler))
+if len(gecenler) > 0:
+    print("Geçenlerin Not Ortalaması",round(sum(gecenler)/len(gecenler),2))
+else:
+    print("Kimse geçememiştir")
