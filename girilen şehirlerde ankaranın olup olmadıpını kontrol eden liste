@@ -1,0 +1,10 @@
+sehirler = []
+for i in range(3):
+    sehir = input("Şehirleri giriniz. ").lower()
+    sehirler.append(sehir)
+for a in sehirler:
+    print(a, "şehri", len(a), "harflidir.")
+if "ankara" in sehirler:
+    print("Listede Ankara bulunuyor. ")
+else:
+    print("Listede Ankara yok. ")
